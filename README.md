@@ -5,12 +5,6 @@ Real Talk is a real-time chat application built using the MERN stack (MongoDB, E
 
 ![Logo](https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App/assets/99233703/1b2cab50-8929-47a8-b634-5a890934bfe5)
 
-## Screenshots
-
-|   |   |
-|---|---|
-| ![Screenshot 1](https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App/assets/99233703/5142ab7b-88b3-4ee3-8fbd-818f591635a7) | ![Screenshot 2](https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App/assets/99233703/2a72a691-054a-4900-8a42-695ce3a9e9e3) |
-| ![Screenshot 3](https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App/assets/99233703/62828302-80ee-423b-9f6f-2c84eba8e86f) | ![Screenshot 4](https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App/assets/99233703/1e0d870d-13d0-48f4-afc5-0f600c3c8bc2) |
 
 
 ## Features
@@ -21,16 +15,8 @@ Real Talk is a real-time chat application built using the MERN stack (MongoDB, E
 - Secure authentication: JWT is used for secure authentication and authorization of users.
 - Responsive UI: The app is designed to provide a seamless experience across different devices and screen sizes.
 
-## Deployment
--The Real Talk chat app is deployed on Render. 
-**[Live Demo](https://realtalk-opov.onrender.com)**
 
 ## Installation
-
-1. Clone the repository:
-
-   
-   https://github.com/SarangaSiriwardhana9/RealTalk-Real-Time-Chat-App.git
 
 2.Navigate to the client folder and install the dependencies:
 
